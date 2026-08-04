@@ -462,7 +462,7 @@ AGPL because this is server software. A permissive licence lets someone run a ho
 
 There's also a practical upside: anyone who works on this ends up with a substantial, real, publicly visible codebase with their commits in it. That's worth considerably more than a portfolio of tutorials.
 
-There is deliberately no separate `CONTRIBUTING.md` and no code of conduct. Every rule those files would carry — the conventions, the definition of a finished PR, the vocabulary discipline — is already in this document, and a second copy of a rule is a second place for it to drift. A code of conduct is worth adding the day the first stranger opens an issue, and not before.
+A `CONTRIBUTING.md` exists, but it carries mechanics only — environment setup, the commands, the working loop, written as steps for someone new to the project. It restates no rules: every rule those files traditionally carry — the conventions, the definition of a finished PR, the vocabulary discipline — lives in this document alone, and `CONTRIBUTING.md` links here rather than copying, because a second copy of a rule is a second place for it to drift. An earlier version of this document rejected a separate contributing file outright; the distinction that changed the decision is that a how-to and a rulebook are different documents, and only one of them holds rules. There is still no code of conduct — worth adding the day the first stranger opens an issue, and not before.
 
 ---
 

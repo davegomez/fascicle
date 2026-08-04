@@ -11,3 +11,6 @@
 - PRs follow `.github/PULL_REQUEST_TEMPLATE.md` — decisions the ticket left
   open get written down there, and actuals are recorded against the ticket's
   estimate.
+- `CONTRIBUTING.md` is mechanics only (setup, commands, working loop) and
+  must never restate a rule — rules live in `PROJECT.md`, link instead of
+  copying.
